@@ -38,6 +38,9 @@ enum CONFIG_INDEX {
 #define CONFIG_ITEM_DNAS         "$DNAS"
 #define CONFIG_ITEM_CONFIGSOURCE "$ConfigSource"
 
+// Per-game parental lock. When set, the parental lock password must be entered to start the game.
+#define CONFIG_ITEM_PARENTAL_LOCK "$ParentalLock"
+
 #define CONFIG_ITEM_OSD_SETTINGS_LANGID "$CustomLanguageValue"
 #define CONFIG_ITEM_OSD_SETTINGS_SOURCE "$CustomLanguageSource"
 #define CONFIG_ITEM_OSD_SETTINGS_ENABLE "$OSDSettingsEnable"
@@ -52,9 +55,10 @@ enum CONFIG_INDEX {
 #define CONFIG_ITEM_GSMFIELDFIX         "$GSMFIELDFix"
 
 // Per-Game CHEAT keys. -Bat-
-#define CONFIG_ITEM_CHEATSSOURCE "$CheatsSource"
-#define CONFIG_ITEM_ENABLECHEAT  "$EnableCheat"
-#define CONFIG_ITEM_CHEATMODE    "$CheatMode"
+#define CONFIG_ITEM_CHEATSSOURCE           "$CheatsSource"
+#define CONFIG_ITEM_ENABLECHEAT            "$EnableCheat"
+#define CONFIG_ITEM_CHEATMODE              "$CheatMode"
+#define CONFIG_ITEM_CHEAT_SELECTION_PREFIX "$CheatSel"
 
 #define CONFIG_ITEM_PADEMUSOURCE     "$PADEMUSource"
 #define CONFIG_ITEM_ENABLEPADEMU     "$EnablePadEmu"
